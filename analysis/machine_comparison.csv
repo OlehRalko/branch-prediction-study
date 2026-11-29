@@ -1,0 +1,5 @@
+machine,label,branch_p0_ns,branch_p1_ns,branch_p50_ns,slowdown,cost_ns,cost_ci_low,cost_ci_high,r2,cmov_p0_ns,cmov_vs_best_branch,alternating_ns,period4_ns,branchless_max_change_pct,o0_gcc_p0_ns,o0_gcc_p50_ns
+A,Machine A: Intel Core i7-12700K (desktop),0.2167,0.2170,2.8001,12.9216,5.3837,5.1762,5.6666,0.9314,0.4317,1.9922,0.2189,0.2180,1.6507,0.5112,3.8754
+B,Machine B: Intel Core Ultra 5 225H (laptop),0.4758,0.2434,3.2003,13.1481,5.6966,5.6333,5.7628,0.9906,0.7056,2.8991,0.5887,0.4541,5.5167,0.6322,4.6859
+C,Machine C: Intel Core Ultra 9 275HX (laptop),0.4400,0.2244,2.9668,13.2179,5.3040,5.2462,5.3653,0.9913,0.6622,2.9503,0.5465,0.3958,4.1918,0.5438,4.3166
+D,Machine D: AMD Ryzen 7 4800H (laptop),0.4688,0.4598,3.3599,7.3074,5.8556,5.8183,5.9092,0.9943,0.5869,1.2765,0.4410,0.4588,0.2389,1.8459,5.5487

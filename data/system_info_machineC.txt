@@ -1,0 +1,30 @@
+machine: C
+date: 28.11.2026 16:05:50,97
+runs: 30
+reps: 1000
+core: 2
+Name                      : Intel(R) Core(TM) Ultra 9 275HX
+Manufacturer              : GenuineIntel
+NumberOfCores             : 24
+NumberOfLogicalProcessors : 24
+MaxClockSpeed             : 2700
+L2CacheSize               : 40960
+L3CacheSize               : 36864
+Caption     : Microsoft Windows 11 Home
+Version     : 10.0.26300
+BuildNumber : 26300
+Manufacturer        : Micro-Star International Co., Ltd.
+Model               : Crosshair 18 HX AI A2XWGXKG
+TotalPhysicalMemory : 33736060928
+Power scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+BatteryStatus            : 2
+EstimatedChargeRemaining : 92
+gcc.exe (GCC) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+clang version 23.1.6 (https://github.com/llvm/llvm-project.git 5b10d2d74929eae78912771222c9855af97496f4)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: <project>/tools/llvm-mingw-20261117-ucrt-x86_64/bin
+Configuration file: <project>/tools/llvm-mingw-20261117-ucrt-x86_64/bin/x86_64-w64-windows-gnu.cfg

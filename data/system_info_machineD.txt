@@ -1,0 +1,30 @@
+machine: D
+date: 28.11.2026 14:50:03,05
+runs: 30
+reps: 1000
+core: 2
+Name                      : AMD Ryzen 7 4800H with Radeon Graphics         
+Manufacturer              : AuthenticAMD
+NumberOfCores             : 8
+NumberOfLogicalProcessors : 16
+MaxClockSpeed             : 2901
+L2CacheSize               : 4096
+L3CacheSize               : 8192
+Caption     : Microsoft Windows 11 Home
+Version     : 10.0.26200
+BuildNumber : 26200
+Manufacturer        : ASUSTeK COMPUTER INC.
+Model               : ROG Strix G713IM_G713IM
+TotalPhysicalMemory : 16558182400
+Power scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)
+BatteryStatus            : 2
+EstimatedChargeRemaining : 
+gcc.exe (GCC) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+clang version 23.1.6 (https://github.com/llvm/llvm-project.git 5b10d2d74929eae78912771222c9855af97496f4)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: <project>/tools/llvm-mingw-20261117-ucrt-x86_64/bin
+Configuration file: <project>/tools/llvm-mingw-20261117-ucrt-x86_64/bin/x86_64-w64-windows-gnu.cfg
